@@ -1,3 +1,5 @@
+- Java 11 기준
+
 # `java.util`
 
 ## JCF(java collection framework)
