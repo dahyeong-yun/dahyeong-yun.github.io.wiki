@@ -3,10 +3,6 @@
 ***
 
 # PL
-## Java
-- cheatsheet
-
-## Javascript
-- cheatsheet
-
-## Python
+- Java
+- Javascript
+- Python
