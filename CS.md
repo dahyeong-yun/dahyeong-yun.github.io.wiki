@@ -2,6 +2,7 @@
   - Discrete Mathematics
   - Linear Algebra
 
+## T
 - Data Structure
 - Algorithm
 
@@ -11,4 +12,5 @@
 
 - Programming Language
 - Database
+
 ## Software Engineering
