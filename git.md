@@ -47,5 +47,11 @@
 git checkout -- .
 ```
 
+### 운영체제간 캐리지 리턴 값 등에 대한 설정
+- https://www.lesstif.com/gitbook/git-crlf-20776404.html
+```
+git config --global core.autocrlf true
+```
+
 # 참고
 - https://git-scm.com/book/ko/v2/Git-%EC%84%9C%EB%B2%84-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C
